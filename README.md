@@ -21,7 +21,7 @@
 ---
 
 ### 📊 Estadísticas de GitHub
-![Estadísticas de GitHub de Julián](https://github-readme-stats-sigma-five.vercel.app/api?username=juespega&show_icons=true&theme=tokyonight)
+![Racha de GitHub de Julián](https://streak-stats.demolab.com?user=juespega&theme=tokyonight)
 
 <!--
 **juespega/juespega** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
