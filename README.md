@@ -12,7 +12,7 @@
 ---
 
 ### 💻 Proyectos Destacados
-* **[☕ Máquina de Café (CLI)]([https://github.com/juespega/proyectos-python/tree/main/01-maquina-cafe])** — Aplicación de consola en Python que despliega un menú interactivo de cafés, gestiona la toma de pedidos del usuario y registra automáticamente el historial de órdenes en un archivo de texto (`.txt`).
+* **[☕ Máquina de Café (CLI)](https://github.com/juespega/proyectos-python/tree/main/01-maquina-cafe)** — Aplicación de consola en Python que despliega un menú interactivo de cafés, gestiona la toma de pedidos del usuario y registra automáticamente el historial de órdenes en un archivo de texto (`.txt`).
 
 ---
 
